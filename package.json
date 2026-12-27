@@ -1,0 +1,2 @@
+{ "name": "greenlandshark", "version": "1.0.0", "private": true, "type": "module",
+  "scripts": { "cek": "node render.mjs check", "suara": "bash suara.sh" }, "dependencies": { "playwright": "1.63.0" } }
